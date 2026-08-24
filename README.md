@@ -42,16 +42,6 @@ mechanical/
 
 目标主控配置为 ESP32-S3 N16R8，即 16 MB Flash 和 8 MB Octal PSRAM。
 
-## 发布检查
-
-硬件 Release 建议使用 `hw-vMAJOR.MINOR.PATCH` 标签，并至少包含：
-
-- 带版本号和日期的原理图 PDF；
-- Gerber/钻孔文件 ZIP；
-- BOM CSV；
-- SMT 坐标文件；
-- PCB 正反面预览和装配说明；
-- 对应固件版本及 SHA-256 校验值。
 
 当前仓库只确认保存了两块板的可编辑工程；制造导出文件尚未纳入，因此打样前仍需分别
 完成 ERC/DRC，并复核板间连接、电源网络、封装方向和生产文件。

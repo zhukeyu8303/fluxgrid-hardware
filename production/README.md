@@ -6,12 +6,19 @@
 ```text
 production/
 └── hw-v1.0.0/
-    ├── gerber.zip
-    ├── bom.csv
-    ├── pick-and-place.csv
-    ├── schematic.pdf
+    ├── controller/
+    │   ├── gerber.zip
+    │   ├── bom.csv
+    │   └── pick-and-place.csv
+    ├── led-matrix/
+    │   ├── gerber.zip
+    │   ├── bom.csv
+    │   └── pick-and-place.csv
+    ├── schematic-controller.pdf
+    ├── schematic-led-matrix.pdf
     └── SHA256SUMS.txt
 ```
 
-不要直接手工修改导出文件；应修改 `eda/FluxGrid.eprj2`、重新执行 ERC/DRC，再完整导出。
-上传前确认板框、层叠、过孔、阻焊、器件面、坐标原点和 BOM/坐标文件中的器件数量一致。
+不要直接手工修改导出文件；应修改 `eda/` 中对应的灯板或驱动板工程、重新执行 ERC/DRC，
+再完整导出。上传前确认两块板的连接定义一致，并分别检查板框、层叠、过孔、阻焊、器件面、
+坐标原点和 BOM/坐标文件中的器件数量。

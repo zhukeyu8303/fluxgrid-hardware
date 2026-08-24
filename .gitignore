@@ -1,0 +1,16 @@
+# LCSC EDA local state and backups
+*.eprj2-journal
+*.autosave
+*.bak
+*.tmp
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated previews and fabrication scratch files
+build/
+output/
+*.log

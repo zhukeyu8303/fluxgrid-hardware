@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.eprj2 binary
+*.zip binary
+*.pdf binary
+*.step binary
+*.stp binary
+*.stl binary
